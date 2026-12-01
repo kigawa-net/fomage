@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 env:
-  harborUser: robot$kigawa-net
+  harborUser: robot$forgejo-ci
   dockerRepository: harbor.kigawa.net/library
   name: fomage
   manifestRepository: kigawa-net/kigawa-net-k8s
